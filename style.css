@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --bg-color: hsl(225, 100%, 94%);
+    --card-color: white;
+    --title-color: hsl(223, 47%, 23%);
+    --buttom-color: hsl(245, 75%, 52%); 
+    --buttom-activate-color: hsl(224, 23%, 55%);
+    --paragraph-font-color: hsl(224, 23%, 55%);
+    --font: "Red Hat Display", sans-serif;
+
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-image: url('images/pattern-background-mobile.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top;   
+}
+
+div.card {
+    background-color: var(--card-color);
+    width: 330px;
+    height: 560px;
+    border-radius: 10px;
+    font-family: var(--font);
+    box-shadow: 2px 4px 15px 4px rgba(0, 0, 0, 0.116);
+}
+
+div.imagem img {
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+    
+}
+
+div.text {
+    text-align: center;
+    font-size: 14px;
+    
+}
+
+div.text h1 {
+    color: var(--title-color);
+    font-weight: 900;
+    padding-top: 20px;
+}
+
+div.text div.description {
+    color: var(--paragraph-font-color);
+    font-weight: 500;
+    padding: 10px 50px;
+}
+
+div.plan {
+    display: flex;
+    background-color: hsl(225, 100%, 98%);
+    flex-flow: row nowrap;
+    width: 280px;
+    height: 80px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+div.price {
+    margin-right: 40px;
+    color: var(--paragraph-font-color);
+    
+}
+
+div.price p.title {
+    color: var(--title-color);
+    font-weight: 900;
+}
+
+button {
+    background-color: var(--buttom-color);
+    color: white;
+    font-family: var(--font);
+    border: none;
+    width: 280px;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-weight: bolder;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: var(--buttom-activate-color);
+    cursor: pointer;
+}
+
+p > a {
+    text-decoration: none;
+    color: var(--paragraph-font-color);
+    font-weight: bolder;
+    font-size: 15px;
+    margin-top: 20px;
+
+}
+
+p > a:hover {
+    color: var(--title-color);
+}
+
+.attribution {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+@media screen and (min-width: 600px) {
+    body {
+        background-image: url('images/pattern-background-desktop.svg');
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: top;
+    }
+}
+
