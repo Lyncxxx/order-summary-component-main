@@ -30,7 +30,7 @@ body {
     background-position: top;   
 }
 
-div.card {
+main {
     background-color: var(--card-color);
     width: 330px;
     height: 560px;
